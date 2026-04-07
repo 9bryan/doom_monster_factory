@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+lib/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# Generated monsters (runtime output — keep monster_template and .gitkeep)
+monsters/*
+!monsters/.gitkeep
+
+# Generated pk3 files (runtime output)
+monsters.pk3/*
+!monsters.pk3/.gitkeep
+
+# Claude settings
+.claude/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store

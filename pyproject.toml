@@ -1,0 +1,22 @@
+[project]
+name = "doom_monster_factory"
+version = "0.1.0"
+description = "doom_monster_factory using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.8.0",
+    "openai>=1.0.0",
+    "pillow>=10.0.0",
+    "rembg>=2.0.0",
+]
+
+[project.scripts]
+kickoff = "doom_monster_factory.main:kickoff"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "flow"

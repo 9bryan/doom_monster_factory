@@ -1,0 +1,8 @@
+$archivepath sounds
+dragon/sight  dragon/sight.wav
+dragon/attack dragon/attack.wav
+dragon/pain   dragon/pain.wav
+dragon/death  dragon/death.wav
+
+dragon/fire   dragon/fire.wav
+dragon/explode dragon/explode.wav
